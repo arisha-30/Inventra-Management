@@ -1,4 +1,4 @@
-# Product Store App
+# Inventra - Product Management System
 
 ## A dynamic, responsive full-stack web application built with MongoDB, Express.js, React, and Node.js (a.k.a. the MERN stack)
 
